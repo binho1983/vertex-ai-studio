@@ -1,0 +1,13 @@
+{
+  "name": "vertex-ai-studio",
+  "version": "1.0.0",
+  "description": "Backend oficial do Vertex AI Studio",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "cors": "^2.8.5"
+  }
+}
